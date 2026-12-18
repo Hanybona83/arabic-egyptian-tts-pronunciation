@@ -1,56 +1,82 @@
 term,vocalized,pronunciation_latin,english,category
-قائمة الدخل,قَائِمَةِ الدَّخْل,qa'imet el-dakhl,income statement,accounting
-الميزانية العمومية,المِيزَانِيَّةِ العُمُومِيَّة,el-mizaniyya el-'omumiyya,balance sheet,accounting
-حقوق الملكية,حُقُوقِ المِلْكِيَّة,hoqouq el-melkiyya,equity,accounting
-رأس المال,رَأْسِ المَال,ra's el-mal,capital,finance
-التدفقات النقدية,التَّدَفُّقَاتِ النَّقْدِيَّة,et-tadaffuqat en-naqdiyya,cash flows,finance
-صافي القيمة الحالية,صَافِي القِيمَةِ الحَالِيَّة,safi el-qima el-haliyya,net present value (NPV),finance
-معدل العائد الداخلي,مُعَدَّلِ العَائِدِ الدَّاخِلِي,mo'addel el-'a'ed ed-dakhli,internal rate of return (IRR),finance
-التدفقات المخصومة,التَّدَفُّقَاتِ المُخَصَّمَة,et-tadaffuqat el-makhsouma,discounted cash flows,finance
-الإيرادات,الإِيرَادَات,el-iradat,revenue,accounting
-التكاليف,التَّكَالِيف,et-takalif,costs,accounting
-مؤشرات الأداء,مُؤَشِّرَاتِ الأَدَاء,mo'ashsherat el-ada',performance indicators (KPIs),business
-هامش الربح,هَامِشِ الرِّبْح,hamesh er-rebh,profit margin,finance
-الإهلاك,الإِهْلَاك,el-ihlak,depreciation,accounting
-مجمع الإهلاك,مُجَمَّعِ الإِهْلَاك,mogamma' el-ihlak,accumulated depreciation,accounting
-المخصص,المُخَصَّص,el-mokhassas,provision,accounting
-الاستحقاق,الاسْتِحْقَاق,el-istihqaq,accrual,accounting
-الأهمية النسبية,الأَهَمِّيَّةِ النِّسْبِيَّة,el-ahammiyya en-nisbiyya,materiality,audit
-التحفظ,التَّحَفُّظ,et-tahaffuz,prudence,audit
-الاستمرارية,الاسْتِمْرَارِيَّة,el-istimrariyya,going concern,audit
-الرقابة الداخلية,الرَّقَابَةِ الدَّاخِلِيَّة,er-raqaba ed-dakhliyya,internal control,audit
-ميزان المراجعة,مِيزَانِ المُرَاجَعَة,mizan el-moraga'a,trial balance,accounting
-الأستاذ العام,الأُسْتَاذِ العَام,el-ostaz el-'am,general ledger,accounting
-القيود اليومية,القُيُودِ اليَوْمِيَّة,el-qoyoud el-yawmiyya,journal entries,accounting
-التسويات الجردية,التَّسْوِيَاتِ الجَرْدِيَّة,et-taswiyat el-gardiyya,inventory adjustments,accounting
-علاوة المخاطر,عِلَاوَةِ المَخَاطِر,'elawet el-makhatir,risk premium,finance
-هيكل رأس المال,هَيْكَلِ رَأْسِ المَال,haykal ra's el-mal,capital structure,finance
-الرفع المالي,الرَّفْعِ المَالِي,er-raf' el-mali,financial leverage,finance
-التضخم,التَّضَخُّم,et-tadakhom,inflation,economics
-الانكماش,الانْكِمَاش,el-inkimash,deflation,economics
-العرض والطلب,العَرْضِ وَالطَّلَب,el-'ard wel-talab,supply and demand,economics
-الناتج المحلي,النَّاتِجِ المَحَلِّي,en-nateg el-mahalli,GDP,economics
-الميزان التجاري,المِيزَانِ التِّجَارِي,el-mizan et-tigari,trade balance,economics
-السياسة النقدية,السِّيَاسَةِ النَّقْدِيَّة,es-siyasa en-naqdiyya,monetary policy,economics
-الحوكمة,الحَوْكَمَة,el-hawkama,governance,business
-أصحاب المصالح,أَصْحَابِ المَصَالِح,ashab el-masalih,stakeholders,business
-سلسلة القيمة,سِلْسِلَةِ القِيمَة,selsela el-qima,value chain,business
-الميزة التنافسية,المِيزَةِ التَّنَافُسِيَّة,el-miza et-tanafusiyya,competitive advantage,business
-إدارة المخاطر,إِدَارَةِ المَخَاطِر,idaret el-makhatir,risk management,business
-تطوير الأعمال,تَطْوِيرِ الأَعْمَال,tatwir el-a'mal,business development,business
-المبيعات,المَبِيعَات,el-mabi'at,sales,business
-التسويق,التَّسْوِيق,et-taswiq,marketing,business
-الهيكل,الهَيْكَل,el-haykal,structure,business
-الشراكة,الشَّرَاكَة,esh-sharaka,partnership,business
-الصفقة,الصَّفْقَة,es-safqa,deal,business
-العميل,العَمِيل,el-'amil,customer,business
-المنافسة,المُنَافَسَة,el-monafasa,competition,business
-التوثيق,التَّوْثِيق,et-tawthiq,documentation,business
-الاتفاق,الاتِّفَاق,el-ittifaq,agreement,business
-المخاطرة,المُخَاطَرَة,el-mokhatara,risk,finance
-المؤشر,المُؤَشِّر,el-mo'ashsher,indicator,business
-النمو,النُّمُو,en-nomo,growth,business
-القرار,القَرَار,el-qarar,decision,business
-السوق,السُّوق,es-souq,market,business
-العلاقة,العَلَاقَة,el-'alaqa,relationship,business
-القناة,القَنَاة,el-qanat,channel,business
+قائمة الدخل,قَائِمَةِ الدَّخْل,qa'imet el-dakhl,income statement,accounting 
+الميزانية العمومية,المِيزَانِيَّةِ العُمُومِيَّة,el-mizaniyya el-'omumiyya,balance sheet,accounting 
+حقوق الملكية,حُقُوقِ المِلْكِيَّة,hoqouq el-melkiyya,equity,accounting 
+رأس المال,رَأْسِ المَال,ra's el-mal,capital,finance 
+التدفقات النقدية,التَّدَفُّقَاتِ النَّقْدِيَّة,et-tadaffuqat en-naqdiyya,cash flows,finance 
+صافي القيمة الحالية,صَافِي القِيمَةِ الحَالِيَّة,safi el-qima el-haliyya,net present value (NPV),finance 
+معدل العائد الداخلي,مُعَدَّلِ العَائِدِ الدَّاخِلِي,mo'addel el-'a'ed ed-dakhli,internal rate of return (IRR),finance 
+التدفقات المخصومة,التَّدَفُّقَاتِ المُخَصَّمَة,et-tadaffuqat el-makhsouma,discounted cash flows,finance 
+الإيرادات,الإِيرَادَات,el-iradat,revenue,accounting 
+التكاليف,التَّكَالِيف,et-takalif,costs,accounting 
+مؤشرات الأداء,مُؤَشِّرَاتِ الأَدَاء,mo'ashsherat el-ada',performance indicators (KPIs),business 
+هامش الربح,هَامِشِ الرِّبْح,hamesh er-rebh,profit margin,finance 
+الإهلاك,الإِهْلَاك,el-ihlak,depreciation,accounting 
+مجمع الإهلاك,مُجَمَّعِ الإِهْلَاك,mogamma' el-ihlak,accumulated depreciation,accounting 
+المخصص,المُخَصَّص,el-mokhassas,provision,accounting 
+الاستحقاق,الاسْتِحْقَاق,el-istihqaq,accrual,accounting 
+الأهمية النسبية,الأَهَمِّيَّةِ النِّسْبِيَّة,el-ahammiyya en-nisbiyya,materiality,audit 
+التحفظ,التَّحَفُّظ,et-tahaffuz,prudence,audit 
+الاستمرارية,الاسْتِمْرَارِيَّة,el-istimrariyya,going concern,audit 
+الرقابة الداخلية,الرَّقَابَةِ الدَّاخِلِيَّة,er-raqaba ed-dakhliyya,internal control,audit 
+ميزان المراجعة,مِيزَانِ المُرَاجَعَة,mizan el-moraga'a,trial balance,accounting 
+الأستاذ العام,الأُسْتَاذِ العَام,el-ostaz el-'am,general ledger,accounting 
+القيود اليومية,القُيُودِ اليَوْمِيَّة,el-qoyoud el-yawmiyya,journal entries,accounting 
+التسويات الجردية,التَّسْوِيَاتِ الجَرْدِيَّة,et-taswiyat el-gardiyya,inventory adjustments,accounting 
+علاوة المخاطر,عِلَاوَةِ المَخَاطِر,'elawet el-makhatir,risk premium,finance 
+هيكل رأس المال,هَيْكَلِ رَأْسِ المَال,haykal ra's el-mal,capital structure,finance 
+الرفع المالي,الرَّفْعِ المَالِي,er-raf' el-mali,financial leverage,finance 
+التضخم,التَّضَخُّم,et-tadakhom,inflation,economics 
+الانكماش,الانْكِمَاش,el-inkimash,deflation,economics 
+العرض والطلب,العَرْضِ وَالطَّلَب,el-'ard wel-talab,supply and demand,economics 
+الناتج المحلي,النَّاتِجِ المَحَلِّي,en-nateg el-mahalli,GDP,economics 
+الميزان التجاري,المِيزَانِ التِّجَارِي,el-mizan et-tigari,trade balance,economics 
+السياسة النقدية,السِّيَاسَةِ النَّقْدِيَّة,es-siyasa en-naqdiyya,monetary policy,economics 
+الحوكمة,الحَوْكَمَة,el-hawkama,governance,business 
+أصحاب المصالح,أَصْحَابِ المَصَالِح,ashab el-masalih,stakeholders,business 
+سلسلة القيمة,سِلْسِلَةِ القِيمَة,selsela el-qima,value chain,business 
+الميزة التنافسية,المِيزَةِ التَّنَافُسِيَّة,el-miza et-tanafusiyya,competitive advantage,business 
+إدارة المخاطر,إِدَارَةِ المَخَاطِر,idaret el-makhatir,risk management,business 
+تطوير الأعمال,تَطْوِيرِ الأَعْمَال,tatwir el-a'mal,business development,business 
+المبيعات,المَبِيعَات,el-mabi'at,sales,business 
+التسويق,التَّسْوِيق,et-taswiq,marketing,business 
+الهيكل,الهَيْكَل,el-haykal,structure,business 
+الشراكة,الشَّرَاكَة,esh-sharaka,partnership,business 
+الصفقة,الصَّفْقَة,es-safqa,deal,business 
+العميل,العَمِيل,el-'amil,customer,business 
+المنافسة,المُنَافَسَة,el-monafasa,competition,business 
+التوثيق,التَّوْثِيق,et-tawthiq,documentation,business 
+الاتفاق,الاتِّفَاق,el-ittifaq,agreement,business 
+المخاطرة,المُخَاطَرَة,el-mokhatara,risk,finance 
+المؤشر,المُؤَشِّر,el-mo'ashsher,indicator,business 
+النمو,النُّمُو,en-nomo,growth,business 
+القرار,القَرَار,el-qarar,decision,business 
+السوق,السُّوق,es-souq,market,business 
+العلاقة,العَلَاقَة,el-'alaqa,relationship,business 
+القناة,القَنَاة,el-qanat,channel,business 
+القيد,القَيْد,,,accounting
+قيود,قُيُود,,,accounting
+القيود,القُيُود,,,accounting
+المقيد,المُقَيَّد,,,accounting
+تقييد,تَقْيِيد,,,accounting
+قيد,قَيْد,,,accounting
+القائمة,القَائِمَة,,,accounting
+قائمة,قَائِمَة,,,accounting
+القيمة,القِيمَة,,,accounting
+قيمة,قِيمَة,,,accounting
+قرار,قَرَار,,,accounting
+قانون,قَانُون,,,accounting
+قوائم,قَوَائِم,,,accounting
+قياس,قِيَاس,,,accounting
+صفقة,صَفْقَة,,,accounting
+قناة,قَنَاة,,,accounting
+تقرير,تَقْرِير,,,accounting
+عقد,عَقْد,,,accounting
+قطاع,قِطَاع,,,accounting
+الرقم,الرَّقْم,,,accounting
+رقم,رَقْم,,,accounting
+قوة,قُوَّة,,,accounting
+قدرة,قُدْرَة,,,accounting
+فريق,فَرِيق,,,accounting
+حقيقي,حَقِيقِي,,,accounting
+علاقة,عَلَاقَة,,,accounting
