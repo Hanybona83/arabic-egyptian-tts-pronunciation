@@ -1,36 +1,51 @@
-# The qaf rule: what the tests actually showed
+# Qaf (ق) behaviour notes - Chatterbox Multilingual, Arabic, CPU
 
-A qaf layer built from a word list is not enough on its own. Measured with
-Chatterbox-Egyptian (MIT), 18 Dec 2026, on real course narration.
+Measured 2026-12-18 on Colab CPU (torch 2.6.0, chatterbox-tts 0.1.7, 2 vCPU).
+Voice: Dr Hany clone, reference 28.74 s. Generation params: exaggeration 0.5, cfg_weight 0.5, temperature 0.8.
+Gate: faster-whisper `small`, Arabic, transcript compared word-by-word after stripping diacritics.
 
-1. **A word alone is read correctly.** "قنوات البيع" as a standalone clip comes
-   out with a proper qaf.
-2. **The same word inside a long sentence drifts.** In a 33-word paragraph the
-   same word came out as a glottal stop. The failure is context, not the letter.
-3. **Diacritics help but do not guarantee it.** Adding tashkeel to the word
-   reduced the drift but did not remove it.
-4. **Joined prefixes make it worse.** The paragraph had "وقنوات" (waw attached).
-   Splitting the prefix is worth trying before anything else.
-5. **Everyday verbs stay colloquial.** Verbs such as بقت / يبقى / قال / قادر keep
-   the glottal stop on purpose. The qaf rule applies to nouns and terms only.
+## Results
 
-Practical conclusion: treat the lexicon as a first pass, then listen to the
-rendered paragraph. If a term drifts, regenerate that paragraph (seeded runs are
-not deterministic) or split the clause. Do not assume a diacritized word will
-survive inside a sentence.
+### Test 1 - the four acceptance words as an isolated list
+Text: `قَنَاة. صَفْقَة. إِغْلَاق. وَيِتْكِتِب.`
+4.56 s audio, 183 s generation.
+ASR: `كامير، صفقة، أدمر، ويد كتب`
+- قَنَاة  FAIL  (heard "كامير")
+- صَفْقَة PASS
+- إِغْلَاق FAIL (heard "أدمر")
+- وَيِتْكِتِب FAIL (heard "ويد كتب")
 
-## Files
+### Test 2 - same words inside a natural sentence, fully vocalised
+Text: `الْقَنَاة بَتَقْفَل الصَّفْقَة، وَبَعْد الْإِغْلَاق وَيِتْكِتِب التَّقْرِير.`
+5.12 s audio, 165 s generation.
+ASR: `او انهتوا متكفر الصفقة وبعد الهلاء ويتكتبوا التقرير`
+- الْقَنَاة  FAIL -> "انهتوا"  (same failure mode as the original "قنوات" -> "أنوات")
+- الصَّفْقَة PASS
+- الْإِغْلَاق FAIL -> "هلاء"
+- وَيِتْكِتِب PASS
 
-- `qaf_lexicon.json` — 369 entries: every noun/term token containing ق in the
-  corpus, vocalized. Daily verbs excluded. Manual overrides for words the
-  diacritizer gets wrong (e.g. وقنوات → وَقَنَوَات).
-- `build_lexicon.py` — regenerates the lexicon from a narration corpus.
+### Test 3 - alternate spellings (ه instead of ة, no hamza on ال)
+Text: `الْقَنَه بَتَقْفَل الصَّفْقَه، وَبَعْد الْاِغْلَاق وَيِتْكِتِب التَّقْرِير.`
+5.96 s audio, 179 s generation.
+ASR: `القنة هو بتقفى للصفقه وبعد إرلاق ويتكتب التقريب`
+- الْقَنَه  PARTIAL - heard "القنة": the qaf IS there
+- الصَّفْقَه PARTIAL - heard "للصفقه": qaf present, spelling shifted
+- الْاِغْلَاق FAIL -> "إرلاق"
+- وَيِتْكِتِب PASS
 
-## Usage
+## Pattern
+1. Qaf **sukun inside a word** (صَفْقَة) is stable - passed in every test.
+2. Qaf **at the start of a word after the definite article** (الْقَنَاة, الْإِغْلَاق) collapses to a glottal stop or is dropped. This is the reported production bug.
+3. Full diacritisation alone does not fix it.
+4. Writing the final taa marbuta as ه (قَنَه, صَفْقَه) produced a recognised qaf in the ASR - the strongest lead, but not yet isolated from other factors.
 
-```bash
-python build_lexicon.py narration/ -o qaf_lexicon.json
-```
+## Hypotheses to test next (cheap, no training)
+- Drop `ال` before any qaf-initial word and start the clause with the word.
+- Prefer ه over ة on qaf-final nouns.
+- Keep qaf words out of clause-initial position when `ال` is required.
+- Re-test each variant 3 times with different seeds to separate signal from sampling noise.
 
-Then apply it word by word to the narration text before synthesis, and review the
-rendered audio for the terms that matter.
+## Known environment traps
+- `chatterbox-tts` pulls torch 2.6 and breaks a preinstalled torchvision (`@torch.library.register_fake("torchvision::nms")` ImportError). Fix: `pip uninstall -y torchvision`.
+- `faster-whisper` + old PyAV raises `TypeError: open() got an unexpected keyword argument 'metadata_errors'`. Fix: pass a numpy array instead of a file path, or upgrade `av`.
+- CPU throughput: ~34x realtime (5.36 s of audio in 184 s). 56 lectures on CPU is not viable.
