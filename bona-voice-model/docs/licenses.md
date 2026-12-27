@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Chatterbox (كود + أوزان، Resemble AI) | MIT | نعم، بلا رسوم ولا سقف استخدام | github.com/resemble-ai/chatterbox وresemble.ai/models/chatterbox |
 | التشيك بوينت المصري AliAbdallah/egyptian-arabic-tts-chatterbox | Apache-2.0 (على بطاقة الموديل) | نعم | huggingface.co/AliAbdallah/egyptian-arabic-tts-chatterbox |
-| بيانات الضبط في هذا المشروع (927 جملة) | مولّدة بقوالبنا من معجمنا | نعم، ملك المستخدم | data/README.md |
+| بيانات الضبط في هذا المشروع (1,329 جملة) | مولّدة بقوالبنا من معجمنا | نعم، ملك المستخدم | data/README.md |
 | Common Voice عربي (اختياري مستقبلًا) | CC0 | نعم | بطاقة المجموعة على Hugging Face |
 | FLEURS ar_eg (اختياري) | CC BY 4.0 | نعم مع النسبة | خرائط مجموعات الكلام العربية 2026 |
 
